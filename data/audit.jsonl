@@ -1,0 +1,5 @@
+{"ts": "2026-12-24 11:14:25", "user": "PMO", "action": "create_todo", "args": {"title": "跟进 R001：外部接口联调延迟3天", "owner": "张三", "risk_id": "R001"}, "ok": true, "summary": "已建待办 T001「跟进 R001：外部接口联调延迟3天」，负责人 张三，优先级 高"}
+{"ts": "2026-12-24 11:14:25", "user": "PMO", "action": "notify_owner", "args": {"owner": "张三", "message": "请跟进待办 T001「跟进 R001：外部接口联调延迟3天」"}, "ok": true, "summary": "已生成给 张三 的通知草稿 Nce0246（仅写本地，未外发）：请跟进待办 T001「跟进 R001：外部接口联调延迟3天」"}
+{"ts": "2026-12-24 11:14:25", "user": "PMO", "action": "create_todo", "args": {"title": "李四在24小时内书面同步客户预期", "owner": "李四", "risk_id": "R002"}, "ok": true, "summary": "已建待办 T002「李四在24小时内书面同步客户预期」，负责人 李四，优先级 中"}
+{"ts": "2026-12-24 11:14:25", "user": "PMO", "action": "create_todo", "args": {"title": "王五本周内修复阻断级缺陷并回归", "owner": "王五", "risk_id": "R003"}, "ok": true, "summary": "已建待办 T003「王五本周内修复阻断级缺陷并回归」，负责人 王五，优先级 中"}
+{"ts": "2026-12-24 11:14:25", "user": "PMO", "action": "notify_owner", "args": {"owner": "王五", "message": "请跟进待办 T003「王五本周内修复阻断级缺陷并回归」"}, "ok": true, "summary": "已生成给 王五 的通知草稿 Nb8c0d3（仅写本地，未外发）：请跟进待办 T003「王五本周内修复阻断级缺陷并回归」"}

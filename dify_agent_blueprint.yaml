@@ -1,0 +1,41 @@
+# Dify 同款 Agent 对照配置清单（非可直接导入的 DSL）
+# 依据：https://docs.dify.ai/zh/cloud/use-dify/nodes/agent
+# 用途：照着在 Dify 网页端逐项配置，与手写 pm-agent 做对照
+app:
+  type: Chatflow / Agent
+  name: 项目管理交付助手-第9周对照
+agent_node:
+  strategy: 函数调用          # 可选：函数调用 / 推理与行动(ReAct)
+  model: 支持 Function Calling 的模型（如 DeepSeek / GPT 系列）
+  instruction: |
+    你是项目管理交付助手，可调用工具查询风险台账、管理本地待办、生成通知草稿。
+    涉及风险、待办、通知时必须先调用工具；写操作需人工授权；通知仅生成草稿，不自动外发。
+    最终回答基于工具返回值并标注数据来源。
+  max_iterations: 5           # 对应手写 max_steps
+  memory: TokenBufferMemory   # 对应 ConversationMemory；窗口越大 token 成本越高
+  tools:
+  - name: query_risks
+    description: 查询项目风险台账。可按风险编号、等级、所属项目过滤。用户问具体风险、等级、应对措施、负责人时调用。
+    required: []
+    write_operation: false
+  - name: create_todo
+    description: 新建一条待办并写入本地数据文件。用户要求创建、新增、记录、提取待办或跟进事项时调用。
+    required: ['title']
+    write_operation: true
+  - name: list_todos
+    description: 列出本地待办清单。可按状态和负责人过滤。用户问有哪些待办、任务清单、跟进事项时调用。
+    required: []
+    write_operation: false
+  - name: notify_owner
+    description: 给指定负责人生成一条通知草稿并写入本地通知日志（不会自动外发）。用户要求通知、提醒、同步给某人时调用。
+    required: ['owner', 'message']
+    write_operation: true
+workflow_suggestion: |
+  开始 → 知识检索(可选) → Agent 节点 → 条件分支(是否含写操作) → 人工确认 → 结束
+  Dify 无关键词工具路由；若工具继续增加，拆成多个 Agent 节点或独立应用
+outputs:
+  - text                      # 最终答案
+  - tool_outputs              # 工具输出
+  - reasoning_trace           # 推理轨迹
+  - iteration_count           # 迭代次数
+  - agent_logs                # Agent 日志

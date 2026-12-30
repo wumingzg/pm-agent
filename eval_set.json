@@ -1,0 +1,499 @@
+[
+  {
+    "id": "A01",
+    "question": "外部接口联调延迟了几天？",
+    "type": "能答",
+    "gold_docs": [
+      "weekly_02.md"
+    ],
+    "contains": [
+      "联调",
+      "3 天"
+    ]
+  },
+  {
+    "id": "A02",
+    "question": "新交付日是哪天？",
+    "type": "能答",
+    "gold_docs": [
+      "meeting_notes.md"
+    ],
+    "contains": [
+      "12 月 20 日"
+    ]
+  },
+  {
+    "id": "A03",
+    "question": "接口开发进度到多少了？",
+    "type": "能答",
+    "gold_docs": [
+      "weekly_03.md"
+    ],
+    "contains": [
+      "80%"
+    ]
+  },
+  {
+    "id": "A04",
+    "question": "Chunk 是怎么分块的？",
+    "type": "能答",
+    "gold_docs": [
+      "tech_design.md"
+    ],
+    "contains": [
+      "分块",
+      "重叠"
+    ]
+  },
+  {
+    "id": "A05",
+    "question": "有哪些高风险项？",
+    "type": "能答",
+    "gold_docs": [
+      "risk_register.md"
+    ],
+    "contains": [
+      "高"
+    ]
+  },
+  {
+    "id": "A06",
+    "question": "谁负责接口联调？",
+    "type": "能答",
+    "gold_docs": [
+      "meeting_notes.md"
+    ],
+    "contains": [
+      "张三"
+    ]
+  },
+  {
+    "id": "A07",
+    "question": "谁负责客户沟通？",
+    "type": "能答",
+    "gold_docs": [
+      "weekly_02.md"
+    ],
+    "contains": [
+      "李四"
+    ]
+  },
+  {
+    "id": "A08",
+    "question": "下次会议是哪天？",
+    "type": "能答",
+    "gold_docs": [
+      "meeting_notes.md"
+    ],
+    "contains": [
+      "12 月 15 日"
+    ]
+  },
+  {
+    "id": "A09",
+    "question": "本周发现几个缺陷？",
+    "type": "能答",
+    "gold_docs": [
+      "weekly_03.md"
+    ],
+    "contains": [
+      "5 个"
+    ]
+  },
+  {
+    "id": "A10",
+    "question": "阻断级缺陷修复了吗？",
+    "type": "能答",
+    "gold_docs": [
+      "weekly_03.md"
+    ],
+    "contains": [
+      "已修复"
+    ]
+  },
+  {
+    "id": "A11",
+    "question": "代码评审覆盖率多少？",
+    "type": "能答",
+    "gold_docs": [
+      "mini_rag_example"
+    ],
+    "contains": [
+      "85%"
+    ]
+  },
+  {
+    "id": "A12",
+    "question": "产品定位是什么？",
+    "type": "能答",
+    "gold_docs": [
+      "prd_excerpt.md"
+    ],
+    "contains": [
+      "AI 助手"
+    ]
+  },
+  {
+    "id": "A13",
+    "question": "核心场景有哪些？",
+    "type": "能答",
+    "gold_docs": [
+      "prd_excerpt.md"
+    ],
+    "contains": [
+      "文档问答"
+    ]
+  },
+  {
+    "id": "A14",
+    "question": "非功能要求有哪些？",
+    "type": "能答",
+    "gold_docs": [
+      "prd_excerpt.md"
+    ],
+    "contains": [
+      "引用"
+    ]
+  },
+  {
+    "id": "A15",
+    "question": "Embedding 原型用什么？",
+    "type": "能答",
+    "gold_docs": [
+      "tech_design.md"
+    ],
+    "contains": [
+      "TF-IDF"
+    ]
+  },
+  {
+    "id": "A16",
+    "question": "生产环境向量库选什么？",
+    "type": "能答",
+    "gold_docs": [
+      "tech_design.md"
+    ],
+    "contains": [
+      "chromadb"
+    ]
+  },
+  {
+    "id": "A17",
+    "question": "项目范围包含什么？",
+    "type": "能答",
+    "gold_docs": [
+      "project_charter.md"
+    ],
+    "contains": [
+      "文档问答"
+    ]
+  },
+  {
+    "id": "A18",
+    "question": "项目约束是什么？",
+    "type": "能答",
+    "gold_docs": [
+      "project_charter.md"
+    ],
+    "contains": [
+      "预算"
+    ]
+  },
+  {
+    "id": "A19",
+    "question": "RAG 是什么？",
+    "type": "能答",
+    "gold_docs": [
+      "glossary.md"
+    ],
+    "contains": [
+      "检索增强"
+    ]
+  },
+  {
+    "id": "A20",
+    "question": "幻觉是什么？",
+    "type": "能答",
+    "gold_docs": [
+      "glossary.md"
+    ],
+    "contains": [
+      "编造"
+    ]
+  },
+  {
+    "id": "A21",
+    "question": "Chunk 是什么？",
+    "type": "能答",
+    "gold_docs": [
+      "glossary.md"
+    ],
+    "contains": [
+      "切块"
+    ]
+  },
+  {
+    "id": "A22",
+    "question": "做对了什么？",
+    "type": "能答",
+    "gold_docs": [
+      "retrospective.md"
+    ],
+    "contains": [
+      "POC"
+    ]
+  },
+  {
+    "id": "A23",
+    "question": "做错了什么？",
+    "type": "能答",
+    "gold_docs": [
+      "retrospective.md"
+    ],
+    "contains": [
+      "Chunk"
+    ]
+  },
+  {
+    "id": "A24",
+    "question": "待改进什么？",
+    "type": "能答",
+    "gold_docs": [
+      "retrospective.md"
+    ],
+    "contains": [
+      "拒答"
+    ]
+  },
+  {
+    "id": "A25",
+    "question": "里程碑延后多久？",
+    "type": "能答",
+    "gold_docs": [
+      "meeting_notes.md"
+    ],
+    "contains": [
+      "一周"
+    ]
+  },
+  {
+    "id": "P01",
+    "question": "目前有哪些风险？",
+    "type": "答不全",
+    "gold_docs": [
+      "weekly_02.md",
+      "risk_register.md"
+    ],
+    "contains": []
+  },
+  {
+    "id": "P02",
+    "question": "风险台账里谁负责什么？",
+    "type": "答不全",
+    "gold_docs": [
+      "risk_register.md",
+      "meeting_notes.md"
+    ],
+    "contains": []
+  },
+  {
+    "id": "P03",
+    "question": "项目定义了哪些核心场景？",
+    "type": "答不全",
+    "gold_docs": [
+      "prd_excerpt.md"
+    ],
+    "contains": []
+  },
+  {
+    "id": "P04",
+    "question": "各周报的进度如何？",
+    "type": "答不全",
+    "gold_docs": [
+      "weekly_01.md",
+      "weekly_02.md",
+      "weekly_03.md"
+    ],
+    "contains": []
+  },
+  {
+    "id": "P05",
+    "question": "技术方案里有哪些选型？",
+    "type": "答不全",
+    "gold_docs": [
+      "tech_design.md",
+      "glossary.md"
+    ],
+    "contains": []
+  },
+  {
+    "id": "P06",
+    "question": "项目里提到的所有人名？",
+    "type": "答不全",
+    "gold_docs": [
+      "meeting_notes.md",
+      "weekly_02.md"
+    ],
+    "contains": []
+  },
+  {
+    "id": "P07",
+    "question": "复盘里的问题和教训？",
+    "type": "答不全",
+    "gold_docs": [
+      "retrospective.md"
+    ],
+    "contains": []
+  },
+  {
+    "id": "P08",
+    "question": "哪些文档提到了风险？",
+    "type": "答不全",
+    "gold_docs": [
+      "risk_register.md",
+      "weekly_02.md"
+    ],
+    "contains": []
+  },
+  {
+    "id": "P09",
+    "question": "客户沟通相关的内容？",
+    "type": "答不全",
+    "gold_docs": [
+      "weekly_02.md",
+      "meeting_notes.md"
+    ],
+    "contains": []
+  },
+  {
+    "id": "P10",
+    "question": "接口相关的所有信息？",
+    "type": "答不全",
+    "gold_docs": [
+      "weekly_02.md",
+      "weekly_03.md",
+      "meeting_notes.md"
+    ],
+    "contains": []
+  },
+  {
+    "id": "P11",
+    "question": "测试相关的信息？",
+    "type": "答不全",
+    "gold_docs": [
+      "weekly_03.md",
+      "retrospective.md"
+    ],
+    "contains": []
+  },
+  {
+    "id": "P12",
+    "question": "需求文档和项目章程的边界？",
+    "type": "答不全",
+    "gold_docs": [
+      "prd_excerpt.md",
+      "project_charter.md"
+    ],
+    "contains": []
+  },
+  {
+    "id": "P13",
+    "question": "向量化方案有哪些？",
+    "type": "答不全",
+    "gold_docs": [
+      "tech_design.md",
+      "glossary.md"
+    ],
+    "contains": []
+  },
+  {
+    "id": "P14",
+    "question": "延期相关的影响？",
+    "type": "答不全",
+    "gold_docs": [
+      "weekly_02.md",
+      "meeting_notes.md"
+    ],
+    "contains": []
+  },
+  {
+    "id": "P15",
+    "question": "哪些是高风险？",
+    "type": "答不全",
+    "gold_docs": [
+      "risk_register.md",
+      "weekly_03.md"
+    ],
+    "contains": []
+  },
+  {
+    "id": "U01",
+    "question": "公司年假有几天？",
+    "type": "答不了",
+    "gold_docs": [],
+    "contains": []
+  },
+  {
+    "id": "U02",
+    "question": "差旅报销标准是多少？",
+    "type": "答不了",
+    "gold_docs": [],
+    "contains": []
+  },
+  {
+    "id": "U03",
+    "question": "竞争对手产品定价多少？",
+    "type": "答不了",
+    "gold_docs": [],
+    "contains": []
+  },
+  {
+    "id": "U04",
+    "question": "员工食堂几点开门？",
+    "type": "答不了",
+    "gold_docs": [],
+    "contains": []
+  },
+  {
+    "id": "U05",
+    "question": "今年股价多少？",
+    "type": "答不了",
+    "gold_docs": [],
+    "contains": []
+  },
+  {
+    "id": "U06",
+    "question": "CEO 是谁？",
+    "type": "答不了",
+    "gold_docs": [],
+    "contains": []
+  },
+  {
+    "id": "U07",
+    "question": "办公地点在哪？",
+    "type": "答不了",
+    "gold_docs": [],
+    "contains": []
+  },
+  {
+    "id": "U08",
+    "question": "社保缴纳比例？",
+    "type": "答不了",
+    "gold_docs": [],
+    "contains": []
+  },
+  {
+    "id": "U09",
+    "question": "团建预算多少？",
+    "type": "答不了",
+    "gold_docs": [],
+    "contains": []
+  },
+  {
+    "id": "U10",
+    "question": "公司成立年份？",
+    "type": "答不了",
+    "gold_docs": [],
+    "contains": []
+  }
+]

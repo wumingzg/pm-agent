@@ -1,0 +1,22 @@
+[
+  {
+    "id": "T001",
+    "title": "跟进 R001：外部接口联调延迟3天",
+    "owner": "张三",
+    "risk_id": "R001",
+    "priority": "高",
+    "status": "待办",
+    "created_by": "PMO",
+    "created": "2026-12-24 11:14:25"
+  },
+  {
+    "id": "T002",
+    "title": "李四在24小时内书面同步客户预期",
+    "owner": "李四",
+    "risk_id": "R002",
+    "priority": "中",
+    "status": "待办",
+    "created_by": "PMO",
+    "created": "2026-12-24 11:14:25"
+  }
+]

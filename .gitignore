@@ -1,0 +1,16 @@
+# 虚拟环境
+.venv/
+venv/
+
+# 密钥文件（绝不推送）
+.env
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
