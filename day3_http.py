@@ -9,7 +9,7 @@ import os
 from dotenv import load_dotenv
 
 # ========== 开关：True=Mock（不联网），False=真实请求 ==========
-USE_MOCK = True
+USE_MOCK = False
 BASE_URL = "https://httpbin.org"
 
 # Day4：从 .env 读密钥，不写死在代码里
